@@ -8,12 +8,12 @@ At Hostral, we are passionate about providing high-quality hosting solutions whi
 
 ## Contact
 
-For any inquiries, suggestions, or collaboration opportunities, please reach out to us at [hostral.online@gmail.com](mailto:hostral.online@gmail.com).
+For any inquiries, suggestions, or collaboration opportunities, please reach out to us at [admin@hostral.com](mailto:admin@hosral.com.
 
 
 ## Connect with Us
 
-- Website: [https://www.hostral.online](https://www.hostral.online)
+- Website: [https://hostral.online](https://hostral.com)
 - LinkedIn: [Hostral](https://www.linkedin.com/company/hostral)
 
 Join us in our journey towards sustainable hosting solutions powered by green energy!
